@@ -15,4 +15,6 @@ yum install git
 https://serverfault.com/questions/170079/forwarding-ports-to-guests-in-libvirt-kvm
 ### ssh
 * service https://www.cyberciti.biz/faq/centos-stop-start-restart-sshd-command/
+### kvm share drive
+http://www.linux-kvm.org/page/9p_virtio
 * root login https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/6/html/v2v_guide/preparation_before_the_p2v_migration-enable_root_login_over_ssh
