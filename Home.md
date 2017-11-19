@@ -14,4 +14,5 @@ yum install git
 ### forward ports to kvm NAT
 https://serverfault.com/questions/170079/forwarding-ports-to-guests-in-libvirt-kvm
 ### ssh
-https://www.cyberciti.biz/faq/centos-stop-start-restart-sshd-command/
+* service https://www.cyberciti.biz/faq/centos-stop-start-restart-sshd-command/
+* root login https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/6/html/v2v_guide/preparation_before_the_p2v_migration-enable_root_login_over_ssh
