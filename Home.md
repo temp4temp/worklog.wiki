@@ -15,8 +15,11 @@ yum install git
 https://serverfault.com/questions/170079/forwarding-ports-to-guests-in-libvirt-kvm
 
 https://serverfault.com/questions/233760/port-forwarding-from-host-to-guest-with-libvirt-0-8-3-using-kvm-on-ubuntu
+
 iptables -t nat -A PREROUTING -p tcp --dport 80 -j DNAT --to 192.168.100.132:80
+
 iptables -t nat -A PREROUTING -p tcp --dport 22 -j DNAT --to 192.168.100.132:22
+
 iptables -I FORWARD -m state -d 192.168.100.0/32 -p tcp --state NEW,RELATED,ESTABLISHED -j ACCEPT
 
 ### ssh
