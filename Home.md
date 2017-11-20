@@ -3,6 +3,9 @@ Welcome to the centos7 worklog wiki!
 # create build machine
 ### install postgres
 https://www.postgresql.org/download/linux/redhat/
+### dump postgres 
+pg_dump dbname > file.sql
+pg_dumpall --roles-only > file.sql
 ### change alternatives
 https://stackoverflow.com/questions/34052046/how-do-i-correct-the-mismatch-of-psql-version-and-postgresql-version
 ### git
