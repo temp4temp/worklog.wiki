@@ -8,6 +8,16 @@ pg_dump dbname > file.sql
 pg_dumpall --roles-only > file.sql
 ### change alternatives
 https://stackoverflow.com/questions/34052046/how-do-i-correct-the-mismatch-of-psql-version-and-postgresql-version
+
+### reset db
+systemctl stop postgresql-9.5.service 
+rm -Rf /var/lib/pgsql/9.5/data/
+/usr/pgsql-9.5/bin/postgresql95-setup initdb
+cp -f /dbdb/dbbase/pg_hba.conf /var/lib/pgsql/9.5/data/
+cp -f /dbdb/dbbase/extention/* /usr/pgsql-9.5/share/extension/
+systemctl start postgresql-9.5.service
+
+
 ### git
 yum install git
 
